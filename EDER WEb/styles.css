@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 255, 255);
+  }
+
+
+  nav ul {
+    display: flex;           
+    justify-content: center; 
+    padding: 10;             
+    margin: 10;              
+    list-style-type: none;   
+  }
+
+  nav ul li {
+    margin: 0 15px;          
+  }
+  nav ul li a {
+    display: block;
+    color: rgb(5, 5, 5);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+
+  
+  head, h1 {
+    text-align: center;
+
+  }
+
+
+  h2, p {
+    margin: 20px;
+  }
+
+  
+  div {
+    margin: 20px;
+    padding: 10px;
+    border: #383535;
+    border-radius: 10px;
+    contain: content;
+    background-color: rgb(207, 207, 207);
+    background-size: 100px 80px;
+    font-size: large;
+
+
+  }
+  
+  
+  
+  
+ 
+
+  
+  
+
+  
