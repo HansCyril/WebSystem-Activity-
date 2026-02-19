@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact Page</title>
+    
+</head>
+<body>
+
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>My Portfolio</h1>
+            <p class="hero-sub">Frontend developer — projects and experiments</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Contact</h2>
+            <p>If you'd like to get in touch, email me at <a href="https://urios.neolms.com/my_profile">Hans.eder@uris.edu.ph</a>.</p>
+        </section>
+
+        <section class="contact-list">
+            <h3>Contact me</h3>
+            <ul>
+                <li class="contact-item">Email: <a href="https://urios.neolms.com/my_profile"target="_blank" rel="noopener" >Hans.eder@uris.edu.ph</a></li>
+                <li class="contact-item">Phone: <a href="tel:+1234567890">+63 976 402 0791</a></li>
+                <li class="contact-item">LinkedIn: <a href="https://www.linkedin.com/in/hans-cyril-eder-54bb423a7/" target="_blank" rel="noopener">linkedin.com/in/hans-cyril-eder-54bb423a7</a></li>
+                <li class="contact-item">GitHub: <a href="https://github.com/HansCyril" target="_blank" rel="noopener">github.com/HansCyril</a></li>
+            </ul>
+
+            <h4>Or send a quick message</h4>
+            <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                <div class="form-actions">
+                    <button class="contact-btn" type="submit">Send</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Hans Cyril</p>
+        </div>
+    </footer>
+</main>
+    <script src="scripts.js"></script>
+    
+</body>
+</html>
